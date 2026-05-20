@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Countries Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <div class="hero">
+      <span class="badge">🌍 Public API Project</span>
+      <h1>Countries Explorer</h1>
+      <p>Type any country name and discover its capital, region, population, currency, and flag.</p>
+    </div>
+
+    <div class="search-box">
+      <input id="countryInput" type="text" placeholder="Example: Egypt, Spain, Japan">
+      <button onclick="getCountry()">Explore</button>
+    </div>
+
+    <div id="result" class="result-box">
+      <div class="empty-state">
+        <div class="icon">🔎</div>
+        <h2>Start searching</h2>
+        <p>Enter a country name above to view country details here.</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
